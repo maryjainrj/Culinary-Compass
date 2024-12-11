@@ -1,0 +1,118 @@
+<!-- Arya Reghu - 8960917 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Culinary Compass -  - Your Cooking Companion</Command></title>
+    <link rel="icon" type="image/png" href="assets/stir-fry.png">
+    <link rel="stylesheet" href="css/recipe.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="js/recipe.js"></script>
+</head>
+<body>
+    <nav id="main-navigation">
+        <div class="logo">
+            <a href="#"><img src="assets/logo.png" alt="Culinary Compass Logo"></a>
+        </div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#">Recipe</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="store.html">Store</a></li>
+        </ul>
+    </nav>
+    <nav class="navbar">
+        <a href="#slider">Images</a>
+        <a href="#details">Ingredients</a>
+        <a href="#method">Method</a>
+        <a href="#tools">Tools</a>
+        <a href="#faq">FAQs</a>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+    <main>
+        <section id="slider" class="recipe-slider">
+            <h2>Recipe Images</h2>
+            <div class="slider">
+                <button id="prev">❮</button>
+                <div class="slider-images">
+                    <img src="assets/biriyani1.jpg" alt="Biriyani Image 1" class="active">
+                    <img src="assets/biriyani2.jpg" alt="Biriyani Image 2">
+                    <img src="assets/biriyani3.jpg" alt="Biriyani Image 3">
+                </div>
+                <button id="next">❯</button>
+            </div>
+        </section>
+        <section id="details">
+            <h2>Ingredients</h2>
+            <div class="scaling-controls">
+                <div class="measurement-toggle">
+                    <input type="radio" id="metric" name="measurement" value="metric" checked>
+                    <label for="metric">Metric</label>
+                    <input type="radio" id="imperial" name="measurement" value="imperial">
+                    <label for="imperial">Imperial</label>
+                </div>
+                <div>
+                    <label for="serving-scale">Servings:</label>
+                    <input type="number" id="serving-scale" min="1" max="10" value="4">
+                </div>
+            </div>
+            <ul id="ingredient-list"></ul>
+            <div class="ingredient-actions">
+                <button id="copy-ingredients">Copy Ingredients</button>
+            </div>
+        </section>
+        <section id="method">
+            <h2>Cooking Method</h2>
+            <ol id="method-list"></ol>
+        </section>
+        <section id="tools">
+            <h2>Cooking Tools</h2>
+            <div id="timers">
+                <h3>Cooking Timer</h3>
+                <div class="timer-inputs">
+                    <input type="number" id="countdown-minutes" placeholder="Minutes" min="0" max="99">
+                    <input type="number" id="countdown-seconds" placeholder="Seconds" min="0" max="59">
+                </div>
+                <div class="timer-controls">
+                    <button id="start-timer">Start Timer</button>
+                    <button id="stop-timer">Stop Timer</button>
+                    <button id="reset-timer">Reset Timer</button>
+                </div>
+                <div id="progress-bar">
+                    <div id="progress"></div>
+                </div>
+                <div id="timer-display"></div>
+                <h3>Stopwatch</h3>
+                <div class="stopwatch-controls">
+                    <button id="start-stopwatch">Start</button>
+                    <button id="stop-stopwatch">Stop</button>
+                    <button id="lap-stopwatch">Lap</button>
+                    <button id="reset-stopwatch">Reset</button>
+                </div>
+                <div id="stopwatch-display">00:00:00</div>
+                <ul id="lap-list"></ul>
+            </div>
+        </section>
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="accordion">
+                <h3>What is the best rice for biriyani?</h3>
+                <div class="content">
+                    Basmati rice is the preferred choice for biriyani due to its fragrance and long grains.
+                </div>
+                <h3>Can I use other meats instead of chicken?</h3>
+                <div class="content">
+                    Yes, you can use mutton, beef, or even vegetables as alternatives.
+                </div>
+                <h3>How do I store leftover biriyani?</h3>
+                <div class="content">
+                    Store it in an airtight container in the refrigerator for up to 3 days.
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Culinary Compass. All rights reserved. - Mary Jain</p>
+    </footer>
+</body>
+</html>
