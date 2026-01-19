@@ -1,4 +1,4 @@
-# webdevelopment_sem1_js
+# Culinary Compass
 
 This cooking website is build from each person's contribution.
 
